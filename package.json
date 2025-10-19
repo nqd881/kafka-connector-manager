@@ -1,0 +1,38 @@
+{
+  "name": "kafka-connector-manager",
+  "version": "4.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/async-retry": "^1.4.9",
+    "@types/jest": "^30.0.0",
+    "@types/lodash": "^4.17.20",
+    "@types/uuid": "^10.0.0",
+    "axios": "^1.11.0",
+    "delay": "^6.0.0",
+    "jest": "^30.0.5",
+    "ts-jest": "^29.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "async-retry": "^1.3.3",
+    "kafka-connect-client": "^2.3.0",
+    "lodash": "^4.17.21",
+    "observable-async-retrier": "^2.0.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "uuid": "^11.1.0"
+  },
+  "files": [
+    "dist"
+  ]
+}
